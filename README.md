@@ -24,3 +24,9 @@ For this project, you will use the Integrated Development Environment (IDE) link
 If you need additional support, please navigate to the course page and reach out to your course instructor.
 ## FUTURE USE
 Take this opportunity to create or add to a simple resume portfolio to highlight and showcase your work for future use in career search, experience, and education!
+
+## Part C
+Customize the HTML user interface for your customer’s application. The user interface should include the shop name, the product names, and the names of the parts.
+File: src/main/resources/templates/mainscreen.html
+Lines: #13-#52
+Alterations: Changed the deault shop, parts, and products headers/titles into 'The Tech Store', 'Computer Components', and 'Computer and Laptops' respectively.
