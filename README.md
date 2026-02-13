@@ -30,3 +30,10 @@ Customize the HTML user interface for your customer’s application. The user in
 File: src/main/resources/templates/mainscreen.html
 Lines: #13-#52
 Alterations: Changed the deault shop, parts, and products headers/titles into 'The Tech Store', 'Computer Components', and 'Computer and Laptops' respectively.
+
+
+## Part D
+Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
+Files: AboutController, about.html, mainscreen.html
+Lines: AboutController-Whole File, about.html-Whole File, mainscreen.html-#89-91
+Alterations: Created about page, made a link on about and mainscreen pages to allow for navigation between both pages
