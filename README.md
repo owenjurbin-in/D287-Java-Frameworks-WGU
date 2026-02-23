@@ -37,3 +37,10 @@ Add an “About” page to the application to describe your chosen customer’s 
 Files: AboutController, about.html, mainscreen.html
 Lines: AboutController-Whole File, about.html-Whole File, mainscreen.html-#89-91
 Alterations: Created about page, made a link on about and mainscreen pages to allow for navigation between both pages
+
+## Part E
+Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
+Files: BootStrapData.java
+Lines: 3, 48-100
+Alterations: Creates 5 default parts and products under the condition ofno prior parts or products existing 
+in the database
