@@ -12,6 +12,7 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import javax.validation.Valid;
 import java.util.ArrayList;
@@ -127,10 +128,25 @@ public class AddProductController {
         return "confirmationdeleteproduct";
     }
 
+    @GetMapping("/buyProduct")
+    public String buyProduct(@RequestParam("productID") int theId, RedirectAttributes redirectAttributes) {
+        ProductService productService = context.getBean(ProductServiceImpl.class);
+        Product product = productService.findById(theId);
+        if(product.getInv() > 0){
+            product.setInv(product.getInv()-1);
+            productService.save(product);
+            redirectAttributes.addFlashAttribute("successMessage", "Purchase successful!");
+        } else {
+            redirectAttributes.addFlashAttribute("errorMessage", "Purchase failed completion!");
+        }
+        return "redirect:/mainscreen";
+    }
+
     public AddProductController(PartService partService) {
         this.partService = partService;
     }
 // make the add and remove buttons work
+
 
     @GetMapping("/associatepart")
     public String associatePart(@Valid @RequestParam("partID") int theID, Model theModel){
