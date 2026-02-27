@@ -51,6 +51,8 @@ public class BootStrapData implements CommandLineRunner {
             amdCPU.setName("AMD High-End CPU");
             amdCPU.setInv(21);
             amdCPU.setPrice(400.0);
+            amdCPU.setMinInv(10);
+            amdCPU.setMaxInv(200);
             outsourcedPartRepository.save(amdCPU);
 
             OutsourcedPart nvidiaGPU = new OutsourcedPart();
@@ -58,6 +60,8 @@ public class BootStrapData implements CommandLineRunner {
             nvidiaGPU.setName("NVIDIA High-End GPU");
             nvidiaGPU.setInv(11);
             nvidiaGPU.setPrice(1600.0);
+            nvidiaGPU.setMinInv(5);
+            nvidiaGPU.setMaxInv(150);
             outsourcedPartRepository.save(nvidiaGPU);
 
             OutsourcedPart samsungSSD = new OutsourcedPart();
@@ -65,6 +69,8 @@ public class BootStrapData implements CommandLineRunner {
             samsungSSD.setName("Samsung Solid-State-Drive");
             samsungSSD.setInv(29);
             samsungSSD.setPrice(240.0);
+            samsungSSD.setMinInv(25);
+            samsungSSD.setMaxInv(300);
             outsourcedPartRepository.save(samsungSSD);
 
             OutsourcedPart corsairRAM = new OutsourcedPart();
@@ -72,6 +78,8 @@ public class BootStrapData implements CommandLineRunner {
             corsairRAM.setName("Corsair RAM");
             corsairRAM.setInv(78);
             corsairRAM.setPrice(250.0);
+            corsairRAM.setMinInv(15);
+            corsairRAM.setMaxInv(150);
             outsourcedPartRepository.save(corsairRAM);
 
             InhousePart customChassis = new InhousePart();
@@ -79,6 +87,8 @@ public class BootStrapData implements CommandLineRunner {
             customChassis.setInv(100);
             customChassis.setPrice(80.0);
             customChassis.setPartId(10001);
+            customChassis.setMinInv(10);
+            customChassis.setMaxInv(200);
             inhousePartRepository.save(customChassis);
 
             Product highEndGamingDesktop = new Product("High End Gaming Desktop", 3500.0, 7);

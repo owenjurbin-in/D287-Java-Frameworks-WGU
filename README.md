@@ -52,3 +52,19 @@ Add a “Buy Now” button to your product list. Your “Buy Now” button must 
 •  Display a message that indicates the success or failure of a purchase.
 Files: AddProductController.java, mainscreen.html
 Lines: AddProductController lines #130-143, mainscreen lines #18-23, #90
+Alterations: Adds a buy button on mainscreen.html page that decreases the inventory count of the
+    associated part by 1 when clicked. 
+
+## Part G
+Modify the parts to track maximum and minimum inventory by doing the following:
+•  Add additional fields to the part entity for maximum and minimum inventory.
+•  Modify the sample inventory to include the maximum and minimum fields.
+•  Add to the InhousePartForm and OutsourcedPartForm forms additional text inputs for the inventory so the user can set the maximum and minimum values.
+•  Rename the file the persistent storage is saved to.
+•  Modify the code to enforce that the inventory is between or at the minimum and maximum value.
+Files: InhousePartForm.html, OutsourcedPartForm.html, applications.properties, BootStrapData.java, Part.java 
+Lines: InhousePartForm.html-Lines #24-26, OutsourcedPartForm.html-Lines #25-27
+       applications.properties-Lines #14, BootStrapData.java-Lines 54-55, 63-64, 72-73, 81-82, 90-91
+       Part.java-Lines 31-33, 47-48, 56-57, 92-107
+Alterations: Adds minInv and minInv values to each part. Changed name of the file persistent storage
+    is saved to into jdbc:h2:file:~/spring-boot-h2-techstore. 
