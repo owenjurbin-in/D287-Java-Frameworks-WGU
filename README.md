@@ -84,3 +84,9 @@ Alterations: Implements logic to ensure parts stay within minInv and maxInv rang
         Imports ValidInventoryParts into Part.java and removed ValidDeletePart. 
         Creates ValidInventoryParts annotation and InventoryPartValidator validator class to house logic and message if
             user changes part inventory outside-of the acceptable range.
+
+## Part I
+Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
+Files: PartTest.java
+Lines: #159-#194
+Alterations: Adds 4 new unit tests getMinInv(), setMinInv(), getMaxInv(), setMaxInv()
