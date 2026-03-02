@@ -68,3 +68,19 @@ Lines: InhousePartForm.html-Lines #24-26, OutsourcedPartForm.html-Lines #25-27
        Part.java-Lines 31-33, 47-48, 56-57, 92-107
 Alterations: Adds minInv and minInv values to each part. Changed name of the file persistent storage
     is saved to into jdbc:h2:file:~/spring-boot-h2-techstore. 
+
+## Part H 
+Add validation for between or at the maximum and minimum fields. The validation must include the following:
+•  Display error messages for low inventory when adding and updating parts if the inventory is less than the minimum number of parts.
+•  Display error messages for low inventory when adding and updating products lowers the part inventory below the minimum.
+•  Display error messages when adding and updating parts if the inventory is greater than the maximum.
+Files: EnufPartsValidator.java, InhousePartForm.html, OutsourcedPartForm.html, Part.java
+       InventoryPartValidator.java, ValidInventoryParts.java
+Lines: EnufPartsValidator-#36-45, InhousePartForm-#13-15, OutsourcedPartForm-#14-16
+       Part.java-#3 & #18, InventoryPartValidator-new file, ValidInventoryParts-new file
+Alterations: Implements logic to ensure parts stay within minInv and maxInv range. Implements logic to ensure parts 
+        associated with products don't drop below minInv value when increasing the inventory of products. 
+        Adds html to raise error messages then part inventory would leave acceptable range. 
+        Imports ValidInventoryParts into Part.java and removed ValidDeletePart. 
+        Creates ValidInventoryParts annotation and InventoryPartValidator validator class to house logic and message if
+            user changes part inventory outside-of the acceptable range.

@@ -33,7 +33,16 @@ public class EnufPartsValidator implements ConstraintValidator<ValidEnufParts, P
         if (product.getId() != 0) {
             Product myProduct = repo.findById((int) product.getId());
             for (Part p : myProduct.getParts()) {
-                if (p.getInv()<(product.getInv()-myProduct.getInv()))return false;
+                int partsRequired = product.getInv() - myProduct.getInv();
+                if (p.getInv() < partsRequired){
+                    return false;
+                }
+                if((p.getInv() - partsRequired) < p.getMinInv()){
+                    constraintValidatorContext.disableDefaultConstraintViolation();
+                    constraintValidatorContext.buildConstraintViolationWithTemplate("Not enough sufficient parts to " +
+                            "build more products. Check part current inventory and minimum inventory levels.").addConstraintViolation();
+                    return false;
+                }
             }
             return true;
         }

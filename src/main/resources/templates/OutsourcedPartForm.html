@@ -11,6 +11,10 @@
 
 <form action="#" th:action="@{/showFormAddOutPart}" th:object="${outsourcedpart}" method="POST"}>
 
+    <div th:if="${#fields.hasErrors('*')}">
+        <div th:each="err : ${#fields.errors('*')}" th:text="${err}"></div>
+    </div>
+
 <!-- Add hidden form field to handle update -->
     <p><input type="hidden" th:field="*{id}"/></p>
 
