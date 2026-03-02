@@ -90,9 +90,3 @@ Add at least two unit tests for the maximum and minimum fields to the PartTest c
 Files: PartTest.java
 Lines: #159-#194
 Alterations: Adds 4 new unit tests getMinInv(), setMinInv(), getMaxInv(), setMaxInv()
-
-## Part J
-Remove the class files for any unused validators in order to clean your code.
-Files: PriceProductValidator.java, ValidDeletePart.java 
-Lines: Delete both files
-Alterations: Removed the unused validator pair PriceProductValidator and ValidDeletePart for code clean-up
